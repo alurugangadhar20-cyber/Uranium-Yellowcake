@@ -1,0 +1,333 @@
+/* UY Startup Window Stylesheet - Dark Theme with Uranium Yellow Accent */
+
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+
+QWidget {
+    font-family: "Segoe UI", "Roboto", "Ubuntu", sans-serif;
+    font-size: 14px;
+    color: #E0E0E0;
+}
+
+QMainWindow {
+    background-color: #1A1A1A;
+}
+
+/* ============================================
+   TITLE BAR
+   ============================================ */
+
+#TitleBar {
+    background-color: #252525;
+    border-bottom: 1px solid #333333;
+    padding: 8px;
+}
+
+#titleLabel {
+    font-size: 16px;
+    font-weight: bold;
+    color: #FFD700;
+    padding-left: 8px;
+}
+
+#minimizeButton, #maximizeButton, #closeButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 4px;
+    min-width: 32px;
+    max-width: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    font-size: 18px;
+    color: #B0B0B0;
+}
+
+#minimizeButton:hover, #maximizeButton:hover {
+    background-color: #3A3A3A;
+    color: #FFFFFF;
+}
+
+#closeButton:hover {
+    background-color: #C42B1C;
+    color: #FFFFFF;
+}
+
+/* ============================================
+   BRAND HEADER
+   ============================================ */
+
+#BrandHeader {
+    background-color: #1A1A1A;
+    padding: 20px;
+}
+
+#logoLabel {
+    font-size: 64px;
+    font-weight: bold;
+    color: qlineargradient(x1:0, y1:0, x2:1, y2:0, 
+        stop:0 #FFD700, stop:1 #FFA500);
+}
+
+#productNameLabel {
+    font-size: 28px;
+    font-weight: 300;
+    color: #FFFFFF;
+    letter-spacing: 2px;
+}
+
+#subtitleLabel {
+    font-size: 14px;
+    color: #808080;
+    letter-spacing: 1px;
+}
+
+/* ============================================
+   ACTION PANEL
+   ============================================ */
+
+#ActionPanel {
+    background-color: #1A1A1A;
+    padding: 10px 20px;
+}
+
+#primaryActionsLayout {
+    spacing: 12px;
+}
+
+#secondaryActionsLayout {
+    spacing: 12px;
+}
+
+QPushButton#primaryButton {
+    background-color: #FFD700;
+    color: #1A1A1A;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    min-width: 180px;
+    min-height: 50px;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #FFC700;
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: #E6B800;
+}
+
+QPushButton#secondaryButton {
+    background-color: #2A2A2A;
+    color: #E0E0E0;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 14px;
+    min-width: 160px;
+    min-height: 44px;
+}
+
+QPushButton#secondaryButton:hover {
+    background-color: #3A3A3A;
+    border-color: #505050;
+}
+
+QPushButton#secondaryButton:pressed {
+    background-color: #252525;
+}
+
+/* ============================================
+   RECENT PROJECTS PANEL
+   ============================================ */
+
+#RecentProjectsPanel {
+    background-color: #1E1E1E;
+    border-radius: 8px;
+    margin: 10px 20px 20px 20px;
+}
+
+#recentProjectsTitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+    padding: 16px 20px 8px 20px;
+}
+
+#searchBox {
+    background-color: #2A2A2A;
+    border: 1px solid #3A3A3A;
+    border-radius: 6px;
+    padding: 10px 14px;
+    color: #E0E0E0;
+    selection-background-color: #FFD700;
+    selection-color: #1A1A1A;
+}
+
+#searchBox:focus {
+    border-color: #FFD700;
+}
+
+#searchBox::placeholder {
+    color: #606060;
+}
+
+#projectListWidget {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: 8px;
+}
+
+#projectListWidget::item {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 4px 8px;
+}
+
+#projectListWidget::item:hover {
+    background-color: #2A2A2A;
+    border-color: #404040;
+}
+
+#projectListWidget::item:selected {
+    background-color: #252525;
+    border-color: #FFD700;
+}
+
+/* Project Item Internal Layout */
+#ProjectItem {
+    background-color: transparent;
+    border-radius: 6px;
+}
+
+#projectNameLabel {
+    font-size: 15px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+#projectPathLabel {
+    font-size: 12px;
+    color: #808080;
+}
+
+#projectTypeLabel {
+    font-size: 11px;
+    color: #606060;
+    background-color: #2A2A3A;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+#lastOpenedLabel {
+    font-size: 12px;
+    color: #606060;
+}
+
+#openButton {
+    background-color: #FFD700;
+    color: #1A1A1A;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 70px;
+}
+
+#openButton:hover {
+    background-color: #FFC700;
+}
+
+#openButton:pressed {
+    background-color: #E6B800;
+}
+
+/* Empty State */
+#emptyStateWidget {
+    background-color: transparent;
+    padding: 40px;
+}
+
+#emptyStateLabel {
+    font-size: 18px;
+    color: #606060;
+    padding: 20px;
+}
+
+#firstLaunchLabel {
+    font-size: 14px;
+    color: #808080;
+    padding-bottom: 20px;
+}
+
+/* No Results State */
+#noResultsLabel {
+    font-size: 16px;
+    color: #606060;
+    padding: 30px;
+}
+
+/* ============================================
+   SETTINGS BUTTON
+   ============================================ */
+
+#settingsButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    color: #808080;
+    font-size: 13px;
+}
+
+#settingsButton:hover {
+    background-color: #2A2A2A;
+    color: #E0E0E0;
+}
+
+#settingsButton:pressed {
+    background-color: #252525;
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+
+QScrollBar:vertical {
+    background-color: #1E1E1E;
+    width: 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #404040;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #505050;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* ============================================
+   MAIN LAYOUT SPACING
+   ============================================ */
+
+#centralWidget {
+    background-color: #1A1A1A;
+}
