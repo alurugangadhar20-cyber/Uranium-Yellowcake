@@ -1,0 +1,440 @@
+/* Uranium Yellowcake - Dark Theme Stylesheet */
+
+/* ===== GLOBAL STYLES ===== */
+QWidget {
+    font-family: "Segoe UI", "Inter", sans-serif;
+    font-size: 13px;
+    color: #e0e0e0;
+    background-color: #121212;
+}
+
+/* ===== TITLE BAR ===== */
+#logoLabel {
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFD700;
+    padding: 4px 8px;
+}
+
+#projectLabel {
+    font-size: 14px;
+    color: #b0b0b0;
+}
+
+#minimizeBtn, #maximizeBtn {
+    background-color: transparent;
+    border: none;
+    color: #b0b0b0;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+#minimizeBtn:hover, #maximizeBtn:hover {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+#closeBtn {
+    background-color: transparent;
+    border: none;
+    color: #b0b0b0;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+#closeBtn:hover {
+    background-color: #c42b1c;
+    color: #ffffff;
+}
+
+/* ===== STARTUP SCREEN ===== */
+#logoLabel {
+    font-size: 72px;
+    font-weight: bold;
+    color: #FFD700;
+    letter-spacing: 4px;
+}
+
+#titleLabel {
+    font-size: 28px;
+    font-weight: 500;
+    color: #ffffff;
+    margin-top: 8px;
+}
+
+#subtitleLabel {
+    font-size: 14px;
+    color: #808080;
+    margin-top: 4px;
+}
+
+#primaryActionBtn {
+    background-color: #FFD700;
+    color: #121212;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#primaryActionBtn:hover {
+    background-color: #ffea00;
+}
+
+#secondaryActionBtn {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #404040;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#secondaryActionBtn:hover {
+    background-color: #3a3a3a;
+    border-color: #505050;
+}
+
+#linkBtn {
+    background-color: transparent;
+    color: #b0b0b0;
+    border: none;
+    text-align: left;
+    padding-left: 8px;
+}
+
+#linkBtn:hover {
+    color: #FFD700;
+}
+
+#sectionLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: #808080;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#searchBox {
+    background-color: #1e1e1e;
+    border: 1px solid #303030;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #e0e0e0;
+}
+
+#searchBox:focus {
+    border-color: #FFD700;
+    background-color: #252525;
+}
+
+#searchBox::placeholder {
+    color: #606060;
+}
+
+#projectList {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+#projectList::item {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+#projectList::item:hover {
+    background-color: #1e1e1e;
+    border-color: #303030;
+}
+
+#projectList::item:selected {
+    background-color: #2a2a2a;
+    border-color: #FFD700;
+}
+
+#projectNameLabel {
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+#projectPathLabel {
+    font-size: 12px;
+    color: #707070;
+}
+
+#projectTypeLabel, #projectTimeLabel {
+    font-size: 11px;
+    color: #606060;
+}
+
+#settingsBtn {
+    background-color: transparent;
+    color: #707070;
+    border: none;
+    border-radius: 4px;
+}
+
+#settingsBtn:hover {
+    color: #b0b0b0;
+    background-color: #1e1e1e;
+}
+
+/* ===== BOTTOM NAVIGATION ===== */
+#navBtn {
+    background-color: transparent;
+    color: #707070;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+#navBtn:hover {
+    background-color: #1e1e1e;
+    color: #b0b0b0;
+}
+
+#navBtn[active="true"] {
+    background-color: #FFD700;
+    color: #121212;
+}
+
+/* ===== PANELS ===== */
+#panelHeader {
+    font-size: 11px;
+    font-weight: 600;
+    color: #808080;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 0;
+}
+
+#projectTree, #layersTree {
+    background-color: transparent;
+    border: none;
+    color: #e0e0e0;
+    outline: none;
+}
+
+#projectTree::item, #layersTree::item {
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+#projectTree::item:hover, #layersTree::item:hover {
+    background-color: #1e1e1e;
+}
+
+#projectTree::item:selected, #layersTree::item:selected {
+    background-color: #2a2a2a;
+    border-left: 2px solid #FFD700;
+}
+
+/* ===== CODE EDITOR ===== */
+#editorTabs {
+    background-color: #1a1a1a;
+    border: none;
+}
+
+#editorTabs::pane {
+    border: none;
+    background-color: #1a1a1a;
+}
+
+#editorTabs::tab-bar {
+    alignment: left;
+}
+
+QTabBar::tab {
+    background-color: #121212;
+    color: #707070;
+    padding: 8px 16px;
+    border: none;
+    border-right: 1px solid #2a2a2a;
+}
+
+QTabBar::tab:selected {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-top: 2px solid #FFD700;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #202020;
+}
+
+#codeEditor {
+    background-color: #1a1a1a;
+    color: #d4d4d4;
+    border: none;
+    font-family: "Consolas", "Monaco", monospace;
+    font-size: 14px;
+    padding: 8px;
+}
+
+/* ===== BOTTOM TABS ===== */
+#bottomTabs {
+    background-color: #1a1a1a;
+    border: none;
+    border-top: 1px solid #2a2a2a;
+}
+
+#bottomTabs::pane {
+    border: none;
+    background-color: #1a1a1a;
+}
+
+#bottomTabs::tab-bar {
+    alignment: left;
+}
+
+#bottomTabs QTabBar::tab {
+    background-color: #121212;
+    color: #707070;
+    padding: 6px 12px;
+    border: none;
+    border-right: 1px solid #2a2a2a;
+}
+
+#bottomTabs QTabBar::tab:selected {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* ===== WORKSPACE SPLITTER ===== */
+#workspaceSplitter::handle {
+    background-color: #2a2a2a;
+    width: 1px;
+}
+
+#workspaceSplitter::handle:hover {
+    background-color: #FFD700;
+}
+
+/* ===== ADD WORKSPACE ===== */
+#addHeaderLabel {
+    font-size: 48px;
+    font-weight: bold;
+    color: #FFD700;
+    letter-spacing: 8px;
+}
+
+#addSubHeaderLabel {
+    font-size: 16px;
+    color: #808080;
+}
+
+#categoryScroll {
+    border: none;
+    background-color: transparent;
+}
+
+#categoryCard {
+    background-color: #1e1e1e;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 16px;
+    min-height: 140px;
+}
+
+#categoryCard:hover {
+    background-color: #252525;
+    border-color: #404040;
+}
+
+#categoryIcon {
+    font-size: 32px;
+    color: #FFD700;
+}
+
+#categoryName {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+#categoryItems {
+    font-size: 11px;
+    color: #606060;
+}
+
+/* ===== SCROLLBARS ===== */
+QScrollBar:vertical {
+    background-color: #121212;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #303030;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #404040;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background-color: #121212;
+    height: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #303030;
+    border-radius: 5px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #404040;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* ===== BUTTONS ===== */
+QPushButton {
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+QPushButton:pressed {
+    background-color: #cc9900;
+}
+
+/* ===== TEXT INPUTS ===== */
+QLineEdit, QTextEdit {
+    padding: 8px;
+    border-radius: 4px;
+}
+
+QLineEdit:focus, QTextEdit:focus {
+    outline: none;
+}
+
+/* ===== TREE WIDGETS ===== */
+QTreeWidget {
+    outline: none;
+}
+
+QTreeWidget::branch:has-children:!has-siblings:closed,
+QTreeWidget::branch:closed:has-children:has-siblings {
+    image: none;
+}
+
+QTreeWidget::branch:open:has-children:!has-siblings,
+QTreeWidget::branch:open:has-children:has-siblings {
+    image: none;
+}
